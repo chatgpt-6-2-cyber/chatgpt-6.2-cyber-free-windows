@@ -1,0 +1,17 @@
+{
+  "name": "chatgpt-ada-free-desktop",
+  "version": "1.0.4",
+  "description": "TypeScript desktop workspace and streaming harness for OpenAI GPT-Ada Voyager",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
